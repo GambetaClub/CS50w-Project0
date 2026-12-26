@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/icon.svg" width="96" height="96" alt="CS50w-Project0 icon"></p>
+
 <div align="center">
 
 # PlayTogether! (Project 0)
